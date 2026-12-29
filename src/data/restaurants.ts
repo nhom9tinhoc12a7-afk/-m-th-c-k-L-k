@@ -1,3 +1,10 @@
+import arulHouseImg from '../assets/images/arul_house_1798521499632.jpg';
+import banhUotImg from '../assets/images/banh_uot_thit_nuong_1798521499008.jpg';
+import bunDoThuImg from '../assets/images/bun_do_thu_1798521498606.jpg';
+import bunGioChiaImg from '../assets/images/bun_gio_chia_co_cuc_1798521499346.jpg';
+import heroDakLakImg from '../assets/images/hero_dak_lak_1798521498097.jpg';
+import hoaLuQuanImg from '../assets/images/hoa_lu_quan_1798521499637.jpg';
+
 /**
  * Dữ liệu 5 quán ăn nổi tiếng tại Buôn Ma Thuột, Đắk Lắk.
  * Ghi chú xác minh:
@@ -53,7 +60,7 @@ export interface Restaurant {
   embedMapUrl: string;
 }
 
-export const HERO_IMAGE = '/src/assets/images/hero_dak_lak_1798521498097.jpg';
+export const HERO_IMAGE = heroDakLakImg;
 
 export const CATEGORY_OPTIONS: { id: FoodCategory; label: string }[] = [
   { id: 'all', label: 'Tất cả quán' },
@@ -89,21 +96,21 @@ export const RESTAURANTS: Restaurant[] = [
     verifiedRating: null,
     ratingNote: 'Xem đánh giá mới nhất trực tiếp trên Google Maps',
     coordinates: { lat: 12.6805, lng: 108.0465 },
-    image: '/src/assets/images/bun_do_thu_1798521498606.jpg',
+    image: bunDoThuImg,
     album: [
       {
-        url: '/src/assets/images/bun_do_thu_1798521498606.jpg',
+        url: bunDoThuImg,
         caption: 'Tô bún đỏ Buôn Ma Thuột nóng hổi với sợi bún lớn và riêu cua',
         objectPosition: 'center center',
       },
       {
-        url: '/src/assets/images/bun_do_thu_1798521498606.jpg',
+        url: bunDoThuImg,
         caption: 'Cận cảnh topping riêu cua, trứng cút, hành phi và rau cần giòn',
         objectPosition: '68% 60%',
         zoomClass: 'scale-125',
       },
       {
-        url: '/src/assets/images/bun_do_thu_1798521498606.jpg',
+        url: bunDoThuImg,
         caption: 'Chén mắm tôm, chanh tươi và rau sống ăn kèm chuẩn vị Ban Mê',
         objectPosition: '22% 62%',
         zoomClass: 'scale-125',
@@ -141,21 +148,21 @@ export const RESTAURANTS: Restaurant[] = [
     verifiedRating: null,
     ratingNote: 'Xem đánh giá mới nhất trực tiếp trên Google Maps',
     coordinates: { lat: 12.6955, lng: 108.0645 },
-    image: '/src/assets/images/banh_uot_thit_nuong_1798521499008.jpg',
+    image: banhUotImg,
     album: [
       {
-        url: '/src/assets/images/banh_uot_thit_nuong_1798521499008.jpg',
+        url: banhUotImg,
         caption: 'Những chồng đĩa bánh ướt nóng hổi bên mẹt thịt nướng và rau sống',
         objectPosition: 'center center',
       },
       {
-        url: '/src/assets/images/banh_uot_thit_nuong_1798521499008.jpg',
+        url: banhUotImg,
         caption: 'Cận cảnh đĩa bánh ướt tráng mỏng mướt điểm mỡ hành, hành phi',
         objectPosition: '28% 58%',
         zoomClass: 'scale-125',
       },
       {
-        url: '/src/assets/images/banh_uot_thit_nuong_1798521499008.jpg',
+        url: banhUotImg,
         caption: 'Thịt nướng than hồng, xoài xanh bào sợi, đồ chua và nước chấm',
         objectPosition: '78% 66%',
         zoomClass: 'scale-125',
@@ -193,15 +200,15 @@ export const RESTAURANTS: Restaurant[] = [
     verifiedRating: '4.4 – 5.0 / 5',
     ratingNote: 'Khoảng đánh giá tổng hợp từ các nền tảng du lịch & Google (tham khảo)',
     coordinates: { lat: 12.699, lng: 108.0675 },
-    image: '/src/assets/images/arul_house_1798521499632.jpg',
+    image: arulHouseImg,
     album: [
       {
-        url: '/src/assets/images/arul_house_1798521499632.jpg',
+        url: arulHouseImg,
         caption: 'Không gian nhà dài Ê Đê mộc mạc giữa vườn cà phê Buôn Ako Dhong',
         objectPosition: 'center center',
       },
       {
-        url: '/src/assets/images/arul_house_1798521499632.jpg',
+        url: arulHouseImg,
         caption: 'Cơm lam, gà nướng và phin cà phê Robusta đậm đà hương vị đại ngàn',
         objectPosition: '50% 82%',
         zoomClass: 'scale-125',
@@ -244,21 +251,21 @@ export const RESTAURANTS: Restaurant[] = [
     verifiedRating: '4.2 / 5',
     ratingNote: 'Điểm đánh giá tham khảo trên hệ thống Google Reviews',
     coordinates: { lat: 12.6925, lng: 108.0585 },
-    image: '/src/assets/images/hoa_lu_quan_1798521499637.jpg',
+    image: hoaLuQuanImg,
     album: [
       {
-        url: '/src/assets/images/hoa_lu_quan_1798521499637.jpg',
+        url: hoaLuQuanImg,
         caption: 'Bàn tiệc gia đình ấm cúng với sườn dê nướng và lẩu dê nóng hổi',
         objectPosition: 'center center',
       },
       {
-        url: '/src/assets/images/hoa_lu_quan_1798521499637.jpg',
+        url: hoaLuQuanImg,
         caption: 'Sườn dê nướng tẩm ướp đậm đà, rắc vừng thơm bên sả nướng',
         objectPosition: '28% 68%',
         zoomClass: 'scale-125',
       },
       {
-        url: '/src/assets/images/hoa_lu_quan_1798521499637.jpg',
+        url: hoaLuQuanImg,
         caption: 'Nồi lẩu dê đất nung cùng nấm, củ sen, đậu phụ và chén chao cay nhẹ',
         objectPosition: '70% 62%',
         zoomClass: 'scale-125',
@@ -296,21 +303,21 @@ export const RESTAURANTS: Restaurant[] = [
     verifiedRating: null,
     ratingNote: 'Xem đánh giá mới nhất trực tiếp trên Google Maps',
     coordinates: { lat: 12.690911, lng: 108.061649 },
-    image: '/src/assets/images/bun_gio_chia_co_cuc_1798521499346.jpg',
+    image: bunGioChiaImg,
     album: [
       {
-        url: '/src/assets/images/bun_gio_chia_co_cuc_1798521499346.jpg',
+        url: bunGioChiaImg,
         caption: 'Tô bún giò chìa nóng hổi với khúc giò lớn hầm mềm và rau tươi',
         objectPosition: 'center center',
       },
       {
-        url: '/src/assets/images/bun_gio_chia_co_cuc_1798521499346.jpg',
+        url: bunGioChiaImg,
         caption: 'Phần giò chìa săn chắc, da bóng mềm thấm đượm tiêu và hành ngò',
         objectPosition: '46% 52%',
         zoomClass: 'scale-125',
       },
       {
-        url: '/src/assets/images/bun_gio_chia_co_cuc_1798521499346.jpg',
+        url: bunGioChiaImg,
         caption: 'Rau sống thái sợi, giá đỗ, chanh ớt tươi cân bằng vị béo của nước dùng',
         objectPosition: '82% 46%',
         zoomClass: 'scale-125',

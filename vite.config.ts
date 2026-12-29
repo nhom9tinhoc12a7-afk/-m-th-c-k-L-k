@@ -6,6 +6,8 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // Dùng đường dẫn tương đối để chạy đúng với mọi tên repo GitHub Pages và cả Preview
+    base: './',
     plugins: [
       react(),
       tailwindcss(),
