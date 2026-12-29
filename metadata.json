@@ -1,0 +1,6 @@
+{
+  "name": "Khám Phá Ẩm Thực Đắk Lắk",
+  "description": "Hương vị đại ngàn – Ăn ngon, nhớ mãi Ban Mê. Cẩm nang khám phá 5 quán ăn ngon nổi tiếng tại Buôn Ma Thuột, Đắk Lắk.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

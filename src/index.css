@@ -1,0 +1,141 @@
+@import "tailwindcss";
+
+/* Biến màu chủ đạo Tây Nguyên: Nâu cà phê, Xanh lá cây, Vàng đất và Trắng kem */
+@theme {
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+
+  --color-coffee: #4a2c1d;
+  --color-coffee-dark: #321d12;
+  --color-coffee-light: #6e4733;
+  --color-forest: #2d5236;
+  --color-forest-dark: #1f3b26;
+  --color-ochre: #b5842a;
+  --color-ochre-light: #d4a64c;
+  --color-cream: #fcfbf8;
+  --color-stone-soft: #f3efe9;
+  --color-stone-line: #e5ddd2;
+  --color-ink: #231914;
+  --color-ink-muted: #645448;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+  }
+
+  /* Tối ưu hiển thị số thẳng hàng */
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Cân đối dòng tiêu đề tránh chữ lẻ */
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Hiệu ứng xuất hiện nhẹ nhàng khi cuộn trang (chỉ dùng transform & opacity) */
+.reveal-hidden {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal-hidden,
+  .reveal-visible {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* Tùy chỉnh giao diện Leaflet map popup theo tông màu Tây Nguyên */
+.daklak-map-container .leaflet-popup-content-wrapper {
+  background: #ffffff;
+  color: #231914;
+  border-radius: 12px;
+  box-shadow: 0 12px 32px rgba(35, 25, 20, 0.16);
+  border: 1px solid #e5ddd2;
+  padding: 0;
+  overflow: hidden;
+}
+
+.daklak-map-container .leaflet-popup-content {
+  margin: 0;
+  min-width: 240px;
+}
+
+.daklak-map-container .leaflet-popup-tip {
+  background: #ffffff;
+}
+
+.daklak-map-container .leaflet-popup-close-button {
+  color: #645448 !important;
+  top: 8px !important;
+  right: 8px !important;
+  font-size: 18px !important;
+}
+
+.daklak-map-container .leaflet-control-zoom a {
+  background-color: #ffffff;
+  color: #4a2c1d;
+  border-color: #e5ddd2;
+}
+
+.daklak-map-container .leaflet-control-zoom a:hover {
+  background-color: #f3efe9;
+  color: #231914;
+}
+
+.daklak-marker-pin {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 9999px;
+  background: #4a2c1d;
+  color: #fcfbf8;
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  border: 2.5px solid #fcfbf8;
+  box-shadow: 0 4px 12px rgba(35, 25, 20, 0.35);
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s ease;
+}
+
+.daklak-marker-pin:hover {
+  transform: scale(1.12);
+  background: #2d5236;
+}
+
+.daklak-marker-pin--active {
+  background: #b5842a;
+  color: #ffffff;
+  transform: scale(1.22);
+  border-color: #ffffff;
+  box-shadow: 0 6px 20px rgba(181, 132, 42, 0.5);
+}
+
+/* Ẩn thanh cuộn phụ trên thanh lọc ngang di động */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
